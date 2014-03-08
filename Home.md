@@ -6,6 +6,9 @@ The following links covers most of what you need to know about using Nimbus in y
 
 [Configuring Nimbus with Autofac](./configuring-nimbus-with-autofac)
 
+[Configuring Nimbus with Windsor](./configuring-nimbus-with-windsor)
+
+
 Sending a Command
 
 Publishing Events
