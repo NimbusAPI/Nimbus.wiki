@@ -24,8 +24,8 @@ To send the command on the bus we use the IBus.Send method.
 	var command = new SendEmailCommand {Recipient= "me@domain.com", Subject="You've got mail", Body="Dear Sir...."};
     bus.Send(command);
 
+In this example we've created a SendEmailCommand class which implments the IBusCommand interface.
 
-To scale the handling of these messages across multiple instances, we just add multiple instances. Nimbus creates a message queue per Command type, so multiple instances will read from the same queue.
 
 ##Handling it
 
@@ -38,9 +38,14 @@ To handle a command, we implement the IHandleCommand interface in our Email Serv
             //Do stuff here, e.g. new up SmtpClient and send email
         }
     }
-	
 
 If we're using an IoC container in our application and Nimbus is registered with it, we can inject constructor parameters in this handler class too.
+
+##Scaling it
+
+To scale the handling of these messages across multiple instances, we just add multiple instances. Nimbus creates a message queue per Command type, so multiple instances will read from the same queue.	
+
+
 
 ##Delayed Sending
 

@@ -11,7 +11,7 @@ The following links covers most of what you need to know about using Nimbus in y
 
 [Sending a Command](./sending-a-command-on-the-bus)
 
-Publishing Events
+[Publishing Events](./publishing-an-event-on-the-bus)
 
 Competing Events
 
