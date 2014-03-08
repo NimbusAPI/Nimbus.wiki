@@ -1,5 +1,3 @@
-# Getting Started with Nimbus #
-
 The first step is to get Nimbus from NuGet
 
 	Install-Package Nimbus
