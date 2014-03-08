@@ -41,3 +41,9 @@ To handle a command, we implement the IHandleCommand interface in our Email Serv
 	
 
 If we're using an IoC container in our application and Nimbus is registered with it, we can inject constructor parameters in this handler class too.
+
+##Delayed Sending
+
+A handy tool we have is to delay the sending of a command until a later time. If we know we need to trigger actions at a certain time we can send a delayed command rather than having to build a storage and timing infrastructure in our app.
+
+To do this we have a couple of methods on our bus. SendAt() and SendAfter(). SendAt takes a DateTimeOffset to specify a specific time and SendAfter takes a TimeSpan to specify a time from now.
