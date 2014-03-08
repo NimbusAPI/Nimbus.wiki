@@ -4,9 +4,9 @@ The following links covers most of what you need to know about using Nimbus in y
 
 [Getting Started with Nimbus](./getting-started-with-nimbus)
 
-[Configuring Nimbus with Autofac](./configuring-with-autofac)
+[Configuring Nimbus with Autofac](./configuring-nimbus-with-autofac)
 
-Sending a command
+Sending a Command
 
 Publishing Events
 
