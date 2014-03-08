@@ -1,9 +1,23 @@
 Welcome to the Nimbus wiki!
 
-## Containers
+The following links covers most of what you need to know about using Nimbus in your apps. If there's anything you think is missing, log an issue and we'll try to get it cleared up.
 
-We currently have support for a number of [IoC Containers](./wiki/IoC-Containers).
+[Getting Started with Nimbus](./wiki/getting-started)
 
-## Logging
+[Configuring Nimbus with Autofac](./wiki/configuring-with-autofac)
 
-We have a built in console logger, or you can look at SerilogSupport
+Sending a command
+
+Publishing Events
+
+Competing Events
+
+Request Response
+
+Multicast Request Response
+
+
+Logging
+
+
+
