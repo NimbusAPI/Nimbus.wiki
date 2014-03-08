@@ -2,9 +2,9 @@ Welcome to the Nimbus wiki!
 
 The following links covers most of what you need to know about using Nimbus in your apps. If there's anything you think is missing, log an issue and we'll try to get it cleared up.
 
-[Getting Started with Nimbus](./wiki/getting-started)
+[Getting Started with Nimbus](./getting-started)
 
-[Configuring Nimbus with Autofac](./wiki/configuring-with-autofac)
+[Configuring Nimbus with Autofac](./configuring-with-autofac)
 
 Sending a command
 
