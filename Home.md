@@ -15,7 +15,7 @@ The following links covers most of what you need to know about using Nimbus in y
 
 Competing Events
 
-Request Response
+[Request Response](./request-response)
 
 Multicast Request Response
 
