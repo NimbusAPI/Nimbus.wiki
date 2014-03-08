@@ -9,7 +9,7 @@ The following links covers most of what you need to know about using Nimbus in y
 [Configuring Nimbus with Windsor](./configuring-nimbus-with-windsor)
 
 
-Sending a Command
+[Sending a Command](./sending-a-command)
 
 Publishing Events
 
