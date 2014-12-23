@@ -9,7 +9,7 @@ This is a variaton on the [Multicast Request Response](./Multicast-Request-Respo
 
 In this Multicast Request Response we only take the first response and discard the rest.
 
-![](../../images/MulticastRequestResponseFirst.png)
+![](./images/MulticastRequestResponseFirst.png)
 
 
 ##How
