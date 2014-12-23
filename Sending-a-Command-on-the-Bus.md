@@ -7,14 +7,14 @@ In a distributed system, you may want to send a command to another part of your 
 The pattern is called Command / Consumer, or Command and Competing Consumer. Competing because we could have multiple applications processing these commands so we can scale out. Because of the queue naming and listener configuration we guarantee that only one of the consuming services will get the command message.
 
 
-With a single consumer this is simple and in block diagrams it looks like this:
+With single consimer this is simple and in block diagrams it looks like this:
 
-![](./images/CommandConsumer.png)
+![](../../images/CommandConsumer.png)
 
 If we scale it out to multiple consumers it looks like this:
 
 
-![](./images/CommandCompetingConsumer.png)
+![](../../images/CommandCompetingConsumer.png)
 
 
 ##How

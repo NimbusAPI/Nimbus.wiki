@@ -7,14 +7,14 @@ There are times when you need to ask a question within your application and get 
 
 This pattern is called Request/Response. The name makes sense, we make a Request and wait for the Response. 
 
-![](./images/RequestResponse.png)
+![](../../images/RequestResponse.png)
 
 If we need to scale this we can add extra responding service instances for built in, pull based load balancing.
 
-![](./images/RequestResponseScaled.png)
+![](../../images/RequestResponseScaled.png)
 
 
-Note that in a loosely couple architecture, ideally the individual components act autonomously and Request Response isn't a patten you don't want to overuse. Also due to the way the return queues for messages are structured in Nimbus, relying on too many Request Response calls isn't necessarly the most performant options.
+Note that in a loosely couple architecture, ideally the individual components act autonomously and Request Response isn't a patten you don't want to overuse. Also due to the way the return queues for messages are structured in Nimbus, relying on too many Request Response calls isn't necessarily the most performant options.
 
 That said, there are times when you just need it so Nimbus has a rich way to return data from another service in your application.
 
@@ -23,7 +23,7 @@ That said, there are times when you just need it so Nimbus has a rich way to ret
 
 To make a request on the bus we need to implment a BusRequest. This looks like:
 
-	public class AccountDetailsRequest : BusRequest<AccountDetailsRequest, AccountDetailsResponse>
+	public class AccountDetailsRequest : IBusRequest<AccountDetailsRequest, AccountDetailsResponse>
 	{
 		public int AccountId {get; set;}
 	
@@ -37,7 +37,7 @@ This looks somewhat awkward, but where associating the request type with our exp
 
 ##Handling it
 
-To implement the handler to fulfill this request we create a class that implements the IHandleRequest interface.
+To implement the handler to fulfil this request we create a class that implements the IHandleRequest interface.
 
 	public class HandleAccountDetailRequests : IHandleRequest<AccountDetailsRequest, AccountDetailsResponse>
 	{

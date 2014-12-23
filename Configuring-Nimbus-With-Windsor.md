@@ -1,6 +1,6 @@
-We've gone through this blow by blow in [the first section](./getting-started-with-nimbus) so if none of this makes sense go back and have a read there, let's just talk about the Windsor bits.
+We've gone through this blow by blow in [the first section](./Getting-Started-With-Nimbus) so if none of this makes sense go back and have a read there, let's just talk about the Autofac  bits.
 
-###Getting Windsor
+Getting Windsor
 
 First thing you need to do is pull down the Windsor provider. This is via NuGet of course.
 
