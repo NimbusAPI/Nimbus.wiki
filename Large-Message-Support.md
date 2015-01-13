@@ -31,3 +31,15 @@ Then as part of your BusBuilder configuration, add this line.
 
 Of course, you can also do this with an IoC container.
 
+    builder.Register(c => new FileSystemStorageBuilder().Configure()
+        .WithStorageDirectory(largeMessageBodyTempPath)
+        .WithLogger(c.Resolve<ILogger>())
+    .Build())
+    .As<ILargeMessageBodyStore>()
+    .SingleInstance();
+
+and
+
+    .WithLargeMessageStorage(sc => sc.WithLargeMessageBodyStore(c.Resolve<ILargeMessageBodyStore>())
+        .WithMaxSmallMessageSize(50*1024)
+        .WithMaxLargeMessageSize(1024*1024))
