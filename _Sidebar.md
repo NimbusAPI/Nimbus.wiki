@@ -8,5 +8,6 @@
 * [Request Response](Request-Response)
 * [Multicast Request Response](Multicast-Request-Response)
 * [Multicast Request Response - take First](Multicast-Request-Response-Take-First)
+* [Large Message Support](Large-Message-Support)
 * [Logging](Logging)
 * [Contributing](Contributing)
