@@ -9,18 +9,17 @@ To configure storage, install the Nimbus.LargeMessages.FileSystem or Nimbus.Larg
 
 Next step is configuration of the storage.
 
-    var largeMessageBodyStorage = new BlobStorageBuilder().Configure()
-        .UsingStorageAccountConnectionString(CommonResources.BlobStorageConnectionString)
-        .WithLogger(logger)
-        .Build();
-
-or for Azure
-
-
     var largeMessageBodyStorage = new FileSystemStorageBuilder().Configure()
         .WithStorageDirectory(largeMessageBodyTempPath)
         .WithLogger(c.Resolve<ILogger>())
         .Build()
+
+or for Azure
+
+    var largeMessageBodyStorage = new BlobStorageBuilder().Configure()
+        .UsingStorageAccountConnectionString(CommonResources.BlobStorageConnectionString)
+        .WithLogger(logger)
+        .Build();
 
 
 Then as part of your BusBuilder configuration, add this line.
