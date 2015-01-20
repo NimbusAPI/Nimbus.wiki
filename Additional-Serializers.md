@@ -1,0 +1,1 @@
+By default we use JSON
