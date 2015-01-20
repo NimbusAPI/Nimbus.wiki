@@ -9,5 +9,6 @@
 * [Multicast Request Response](Multicast-Request-Response)
 * [Multicast Request Response - take First](Multicast-Request-Response-Take-First)
 * [Large Message Support](Large-Message-Support)
+* [Additional Serializers](Additional-Serializers)
 * [Logging](Logging)
 * [Contributing](Contributing)
