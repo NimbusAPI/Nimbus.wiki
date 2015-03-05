@@ -3,6 +3,7 @@
 * [Getting Started with Nimbus](Getting-Started-With-Nimbus)
 * [Configuring Nimbus With Autofac](Configuring-Nimbus-With-Autofac)
 * [Configuring Nimbus With Windsor](Configuring-Nimbus-With-Windsor)
+* [Configuring Nimbus With Ninject](Configuring-Nimbus-With-Ninject)
 * [Sending a Command on the Bus](Sending-a-Command-on-the-Bus)
 * [Publishing an Event on the Bus](Publishing-an-Event-on-the-Bus)
 * [Request Response](Request-Response)
