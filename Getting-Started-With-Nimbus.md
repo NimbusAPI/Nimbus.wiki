@@ -13,13 +13,10 @@ If you don't want to use an IoC container (but we think you probably should) you
     // This is how you tell Nimbus where to find all your message types and handlers.
     var typeProvider = new AssemblyScanningTypeProvider(Assembly.GetExecutingAssembly());
 
-    var messageHandlerFactory = new DefaultMessageHandlerFactory(typeProvider);
-
     var bus = new BusBuilder().Configure()
                                 .WithNames("MyApplication", Environment.MachineName)
                                 .WithConnectionString(connectionString)
                                 .WithTypesFrom(typeProvider)
-                                .WithDefaultHandlerFactory(messageHandlerFactory)
                                 .WithDefaultTimeout(TimeSpan.FromSeconds(10))
                                 .Build();
     bus.Start();
@@ -43,15 +40,7 @@ This is your connection string, the address of your Azure Service Bus namespace.
 	var typeProvider = new AssemblyScanningTypeProvider(Assembly.GetExecutingAssembly());
 
 
-Next up is your type provider. This is what Nimbus uses to find all the messages you want to put on the bus and handle from the bus, as well as all your handlers. The default AssemblyScanningTypeProvider is what you most likely what you want here unless you want to do something funky. It will scan all the assemblies you pass in to it for any Events, Commands, Requests and their related Handlers so we can register them. The argument here is a param array of Assembles so you can have your messages and handlers in multiple assemblies (you will want this in any real world app) and pass them in as arguments
-
-####Handler Factories
-
-    var messageHandlerFactory = new DefaultMessageHandlerFactory(typeProvider);
-
-The next line here is the Handler Factory. This is the class that will manage the instatiation of your message handlers. We'll show more examples of message handlers in later pages. The DefaultMessageHandlerFactory instantiates them through a basic Activator.CreateInstance call. This means your handlers can't have any constructor dependencies (if you don't know why you'd need an IoC container this is probably fine). 
-
-When it's time to add an IoC container, this is the line that will change.
+Next up is your type provider. This is what Nimbus uses to find all the messages you want to put on the bus and handle from the bus, as well as all your handlers. The default AssemblyScanningTypeProvider is what you most likely what you want here unless you want to do something funky. It will scan all the assemblies you pass in to it for any Events, Commands, Requests and their related Handlers so we can register them. The argument here is a param array of Assembles so you can have your messages and handlers in multiple assemblies (you will want this in any real world app) and pass them in as arguments. Handlers are instantiated through a basic Activator.CreateInstance call. This means your handlers can't have any constructor dependencies (if you don't know why you'd need an IoC container this is probably fine). 
 
 ####Building the bus
 
@@ -60,7 +49,6 @@ When it's time to add an IoC container, this is the line that will change.
                                 .WithNames("MyApplication", Environment.MachineName)
                                 .WithConnectionString(connectionString)
                                 .WithTypesFrom(typeProvider)
-                                .WithDefaultHandlerFactory(messageHandlerFactory)
                                 .WithDefaultTimeout(TimeSpan.FromSeconds(10))
                                 .Build();
     bus.Start();
