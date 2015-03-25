@@ -30,5 +30,5 @@ And then we make a MulticastRequest on the bus and await the IEnumerable collect
 
 ##Handling it
 
-To implement the handler to fulfil this request we implement IHandleRequest handler class as we would for a simple [Request Response](./Request-Response.html).
+To implement the handler to fulfil this request we implement IHandleMulticastRequest handler class, similar to how he would implement IHandleRequest for a simple [Request Response](./Request-Response.html).
 
