@@ -5,7 +5,7 @@ To work around this, Nimbus has what we call Large Message Storage. If configure
 Currently we support a shared file system and Azure Blob Storage as message stores.
 
 
-To configure storage, install the Nimbus.LargeMessages.FileSystem or Nimbus.LargeMessags.Azure packages.
+To configure storage, install the Nimbus.LargeMessages.FileSystem or Nimbus.LargeMessages.Azure packages.
 
 Next step is configuration of the storage.
 
