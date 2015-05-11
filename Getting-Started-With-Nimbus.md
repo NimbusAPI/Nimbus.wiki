@@ -53,7 +53,7 @@ Next up is your type provider. This is what Nimbus uses to find all the messages
                                 .Build();
     bus.Start();
 
-Alright so this is the big one. We have a fluent interface for the configuration and instantiation of the bus. Most of the lines here are going to make sense now. WithConnectionString passes in the addressing of our Azure Namespace, we're passing in our Type Provider as aell as our Handler Factory and the Default Timeout should be self explainatory.
+Alright so this is the big one. We have a fluent interface for the configuration and instantiation of the bus. Most of the lines here are going to make sense now. WithConnectionString passes in the addressing of our Azure Namespace, we're passing in our Type Provider as well as our Handler Factory and the Default Timeout should be self explanatory.
 
 The only thing that needs explaining here is the WithNames line.
 
