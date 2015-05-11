@@ -1,4 +1,4 @@
-We've gone through this blow by blow in [the first section](./Getting-Started-With-Nimbus) so if none of this makes sense go back and have a read there, let's just talk about the Autofac  bits.
+We've gone through this blow by blow in [the first section](./Getting-Started-With-Nimbus) so if none of this makes sense go back and have a read there, let's just talk about the Windsor bits.
 
 Getting Windsor
 
