@@ -8,6 +8,7 @@ First thing you need to do is pull down the Autofac provider. This is via NuGet 
 
 Now we configure Nimbus and register it with the container 
     
+    // This is how you tell Nimbus where to find all your message types and handlers.
     var handlerTypesProvider = new AssemblyScanningTypeProvider(Assembly.GetExecutingAssembly());
     
     builder.RegisterNimbus(handlerTypesProvider);
