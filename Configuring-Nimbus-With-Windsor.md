@@ -8,7 +8,7 @@ First thing you need to do is pull down the Windsor provider. This is via NuGet 
 
 Now we configure Nimbus and register it with the container 
 
-
+    // This is how you tell Nimbus where to find all your message types and handlers.
     var typeProvider = new AssemblyScanningTypeProvider(Assembly.GetExecutingAssembly());
 
     container.RegisterNimbus(typeProvider);
