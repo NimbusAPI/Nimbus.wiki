@@ -14,6 +14,7 @@ Now we configure Nimbus and register it with the container
 	var handlersAssembly = Assembly.GetExecutingAssembly();
 	var messagesAssembly = Assembly.GetExecutingAssembly();
 
+        // This is how you tell Nimbus where to find all your message types and handlers.
 	var handlerTypesProvider = new AssemblyScanningTypeProvider(handlersAssembly, messagesAssembly);
 
 	kernel.RegisterNimbus(handlerTypesProvider);
