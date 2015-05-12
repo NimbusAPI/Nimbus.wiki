@@ -10,7 +10,7 @@ Nimbus provides implementations of all of the common messaging patterns for buil
 
 ## How to get started ?
 
-This wiki has step by step instructions for getting up and running with Nimbus as well as an explaination of Nimbus's messaging patterns and how to implement them. Follow the links on the right for a quick and easy guide to building applications with Nimbus.
+This wiki has step by step instructions for getting up and running with Nimbus as well as an explanation of Nimbus's messaging patterns and how to implement them. Follow the links on the right for a quick and easy guide to building applications with Nimbus.
 
 If you want more code, clone the source and have a look at the [Sample Applications](https://github.com/NimbusAPI/Nimbus/tree/master/src/Samples).
 
