@@ -2,7 +2,7 @@
 
 In a distributed system, the different components need to react to significant business events that take place that are raised by other components of the system.
 
-Events in your architecture might be things like OrderConfirmed, CustomerCreated or AccountSuspended. These events may of interest to many other parts of your system.
+Events in your architecture might be things like OrderConfirmed, CustomerCreated or AccountSuspended. These events may be of interest to many other parts of your system.
 
 ##The pattern
 
