@@ -10,7 +10,9 @@ Now we configure Nimbus and register it with the container
 
     // This is how you tell Nimbus where to find all your message types and handlers.
     var typeProvider = new AssemblyScanningTypeProvider(Assembly.GetExecutingAssembly());
+    var container = new WindsorContainer();
 
+    // This line requires: using Nimbus.Windsor.Configuration
     container.RegisterNimbus(typeProvider);
     container.Register(Component.For<IBus>()
                                 .ImplementedBy<Bus>()
