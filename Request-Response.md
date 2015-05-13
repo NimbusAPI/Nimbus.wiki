@@ -14,7 +14,7 @@ If we need to scale this we can add extra responding service instances for built
 ![](./images/RequestResponseScaled.png)
 
 
-Note that in a loosely couple architecture, ideally the individual components act autonomously and Request Response isn't a patten you don't want to overuse. Also due to the way the return queues for messages are structured in Nimbus, relying on too many Request Response calls isn't necessarily the most performant options.
+Note that in a loosely coupled architecture, ideally the individual components act autonomously and Request Response isn't a patten you want to overuse. Also due to the way the return queues for messages are structured in Nimbus, relying on too many Request Response calls isn't necessarily the most performant options.
 
 That said, there are times when you just need it so Nimbus has a rich way to return data from another service in your application.
 
