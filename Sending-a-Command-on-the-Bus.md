@@ -24,7 +24,7 @@ To send the command on the bus we use the IBus.Send method.
 	var command = new SendEmailCommand {Recipient= "me@domain.com", Subject="You've got mail", Body="Dear Sir...."};
     bus.Send(command);
 
-In this example we've created a SendEmailCommand class which implments the IBusCommand interface as follows:
+In this example we've created a SendEmailCommand class which implements the IBusCommand interface as follows:
 
 	public class SendEmailCommand : IBusCommand
 	{
