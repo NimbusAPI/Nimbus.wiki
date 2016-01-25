@@ -29,7 +29,7 @@ Of course you can register a console logger with your container if you really wa
 
 Also you need to tell the BusBuilder to use the SerilogLogger during the configuration, otherwise the default is NullLogger.
 
-Assuming you are using Autofac & Nimbus.Logger.SeriLog Extension.
+Assuming you are using Autofac & [Nimbus.Logger.SeriLog Extension](https://github.com/NimbusAPI/Nimbus/blob/master/src/Extensions/Nimbus.Logger.Serilog/Configuration/BusBuilderConfigurationSerilogExtensions.cs). 
 
 Add chain below method when you register your BusBuilder. 
 ```c#
