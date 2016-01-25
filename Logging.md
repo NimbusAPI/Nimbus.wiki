@@ -27,3 +27,30 @@ Of course you can register a console logger with your container if you really wa
        .SingleInstance();
 
 
+Also you need to tell the BusBuilder to use the SerilogLogger during the configuration, otherwise the default is NullLogger.
+
+Assuming you are using Autofac & Nimbus.Logger.SeriLog Extension.
+
+Add chain below method when you register your BusBuilder. 
+```c#
+ .WithSerilogLogger()
+```
+
+**ex:**
+```c#
+ builder.Register(componentContext => new BusBuilder()
+                    .Configure()
+                    .WithTransport(new WindowsServiceBusTransportConfiguration()
+                        .WithConnectionString(connectionString)
+                    )
+                    .WithNames("Maker", Environment.MachineName)
+                    .WithTypesFrom(typeProvider)
+                    .WithSerilogLogger()
+                    .WithAutofacDefaults(componentContext)
+                    .Build()
+                 )
+                .As<IBus>()
+                .AutoActivate()
+                .OnActivated(c => c.Instance.Start())
+                .SingleInstance();
+```
