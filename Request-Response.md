@@ -29,7 +29,7 @@ To make a request on the bus we need to implment a BusRequest. This looks like:
 	
 	}
 
-This looks somewhat awkward, but where associating the request type with our expected response type. Now we can put it on the bus like this:
+This looks somewhat awkward, but we're associating the request type with our expected response type. Now we can put it on the bus like this:
 
 	var response = await bus.Request(new AccountDetailsRequest{AccountID=1234});
 
