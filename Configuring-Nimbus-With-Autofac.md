@@ -1,6 +1,6 @@
 We've gone through this blow by blow in [the first section](./Getting-Started-With-Nimbus.html) so if none of this makes sense go back and have a read there, let's just talk about the Autofac  bits.
 
-Getting Autofac
+## Getting Autofac
 
 First thing you need to do is pull down the Autofac provider. This is via NuGet of course.
 
@@ -27,15 +27,15 @@ Now we configure Nimbus and register it with the container
     var container = builder.Build();
 
 
-##Breaking it down
+## Breaking it down
 
-###Registering the handler types 
+### Registering the handler types 
 
 	builder.RegisterNimbus(handlerTypesProvider);
 
 There's an extension method that will register all of the various message handlers with the container. We call it with our handler type provider.
 
-###Autofac registration
+### Autofac registration
     builder.Register(componentContext => new BusBuilder()
                          .Configure()
                          .WithConnectionString(connectionString)
@@ -46,10 +46,10 @@ There's an extension method that will register all of the various message handle
 
 This is the configuration call we've already seen with one difference. We've already registered our handlers with Autofac but we need to tell the container how to build the configure the bus. You can dig into the source if you want to see how it works, but the .WithAutofacDefaults call is what you'll need.
 
-###Registering IBus
+### Registering IBus
 
 If you've used Autofac before you'll know you want to register the bus as an IBus so you can use it as a dependency in the rest of your code. We've registered it as SingleInstance of course because we only want one instance of the bus in our app.
 
-###Starting the bus
+### Starting the bus
 Once the Bus is registered we want to start it. To do that we call .AutoActivate() in Autofac to instantiate Nimbus and use the OnActivated delegate to start the bus. This means that when your container is built, Nimbus will be started.
 
