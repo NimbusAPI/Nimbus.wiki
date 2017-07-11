@@ -15,7 +15,7 @@ This wiki has step by step instructions for getting up and running with Nimbus a
 If you want more code, clone the source and have a look at the [Sample Applications](https://github.com/NimbusAPI/Nimbus/tree/master/src/Samples).
 
 
-##Who is responsible ?
+## Who is responsible ?
 
 Nimbus is brought to you by Andrew Harcourt [@uglybugger](http://twitter.com/uglybugger) and Damian Maclennan [@damianm](http://twitter.com/damianm).
 
