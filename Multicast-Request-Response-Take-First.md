@@ -1,18 +1,15 @@
-
-##Why
+## Why
 
 This is a variaton on the [Multicast Request Response](./Multicast-Request-Response) example. Instead of the scenario where we want to collect all responses we may only care about latency and the time to the first response.
 
-
-
-##The Pattern
+## The Pattern
 
 In this Multicast Request Response we only take the first response and discard the rest.
 
 ![](./images/MulticastRequestResponseFirst.png)
 
 
-##How
+## How
 
 To make the request on the bus we implement the same IBusRequest. This might look like:
 
@@ -28,7 +25,7 @@ And then we make a MulticastRequest on the bus and call First
 
 
 
-##Handling it
+## Handling it
 
 To implement the handler to fulfil this request we implement IHandleRequest handler class as we would for a simple [Request Response](./Request-Response).
 
