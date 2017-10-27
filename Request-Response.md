@@ -1,9 +1,9 @@
-##Why
+## Why
 
 There are times when you need to ask a question within your application and get an answer. This might be something like GetAccountDetails(1234). 
 
 
-##The Pattern
+## The Pattern
 
 This pattern is called Request/Response. The name makes sense, we make a Request and wait for the Response. 
 
@@ -19,7 +19,7 @@ Note that in a loosely coupled architecture, ideally the individual components a
 That said, there are times when you just need it so Nimbus has a rich way to return data from another service in your application.
 
 
-##How
+## How
 
 To make a request on the bus we need to implment a BusRequest. This looks like:
 
@@ -35,7 +35,7 @@ This looks somewhat awkward, but we're associating the request type with our exp
 
 
 
-##Handling it
+## Handling it
 
 To implement the handler to fulfil this request we create a class that implements the IHandleRequest interface.
 
@@ -50,6 +50,6 @@ To implement the handler to fulfil this request we create a class that implement
 	}
 
 
-##Scaling it
+## Scaling it
 
 We can add multiple listeners for the request as seen in the diagram above and this will balance the requests across the handlers in a pull based way without additional configuration.
