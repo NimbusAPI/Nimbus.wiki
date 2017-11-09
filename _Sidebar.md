@@ -1,6 +1,9 @@
 [Home](Home)
 
 * [Getting Started with Nimbus](Getting-Started-With-Nimbus)
+* [Configuring a Transport](Configuring-a-Transport)
+
+
 * [Configuring Nimbus With Autofac](Configuring-Nimbus-With-Autofac)
 * [Configuring Nimbus With Windsor](Configuring-Nimbus-With-Windsor)
 * [Configuring Nimbus With Ninject](Configuring-Nimbus-With-Ninject)
