@@ -6,8 +6,8 @@ As a result, we now allow pluggable transports for Nimbus to use a different und
 
 We currently offer:
 
-* [Windows Service Bus](Windows-Service-Bus)
-* Azure Service Bus
-* Redis
-* In Memory 
+* [Windows Service Bus](Windows-Service-Bus)  
+* [Azure Service Bus](azure-service-bus-transport)  
+* [Redis](redis-transport)  
+* [In Memory](in-memory-transport)  
 
