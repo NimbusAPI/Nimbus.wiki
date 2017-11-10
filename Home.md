@@ -15,13 +15,13 @@ We've just (as in Nov '17) released version 3.0 and some of the documentation is
 
 This wiki has step by step instructions for getting up and running with Nimbus as well as an explanation of Nimbus's messaging patterns and how to implement them. Follow the links on the right for a quick and easy guide to building applications with Nimbus.
 
-If you want more code, clone the source and have a look at the [Sample Applications](https://github.com/NimbusAPI/Nimbus/tree/master/src/Samples).
+If you want more code, have a look at the [Sample Application](https://github.com/NimbusAPI/nimbus-samples-stackcafe).
 
 
 ## Who is responsible ?
 
 Nimbus is brought to you by Andrew Harcourt [@uglybugger](http://twitter.com/uglybugger) and Damian Maclennan [@damianm](http://twitter.com/damianm).
 
-You can follow Nimbus updates on the [NimbusAPI](http://twitter.com/nimbusapi) Twitter account.
+You can follow Nimbus updates on the [NimbusAPI](http://twitter.com/nimbusapi) Twitter account or come and chat on the [Gitter channel](https://gitter.im/NimbusAPI/Nimbus)
 
 Are you using Nimbus? We'd love to hear from you. Please get in touch and let us know what you're up to!
