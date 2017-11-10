@@ -7,9 +7,6 @@ Nimbus was designed to be lightweight and pluggable. We allow you to bring your 
 
 Nimbus provides implementations of all of the common messaging patterns for building distributed, service-oriented systems.
 
-## IMPORTANT
-
-We've just (as in Nov '17) released version 3.0 and some of the documentation is out of date. We're going to fix this over the next few days, as well as put up a more recent sample app. In the meantime you can read about the [breaking changes](http://nimbusapi.com/2016/04/24/nimbus-30-nearing-release/) and ping @damianmac on the Gitter channel if you have questions.
 
 ## How to get started ?
 
