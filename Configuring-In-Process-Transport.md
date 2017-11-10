@@ -6,7 +6,7 @@ You can use an In-Process transport for Nimbus for running as a mediator in a si
 Then you configure the transport and pass it to the Bus Builder.
 
 
-    var transport = new InProcessConfiguration();
+    var transport = new InProcessTransportConfiguration();
 
     var bus = new BusBuilder().Configure()
                                 .WithNames("MyApplication", Environment.MachineName)

@@ -18,7 +18,7 @@ Now we configure Nimbus and register it with the container
                                 .ImplementedBy<Bus>()
                                 .UsingFactoryMethod<IBus>(() => new BusBuilder()
                                                                 .Configure()
-                                                                .WithConnectionString(connectionString)
+                                                                .WithTransport(new InProcessTransportConfiguration()
                                                                 .WithNames("PingPong.Windsor", Environment.MachineName)
                                                                 .WithTypesFrom(typeProvider)
                                                                 .WithWindsorDefaults(container)

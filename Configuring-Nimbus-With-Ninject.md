@@ -21,7 +21,7 @@ Now we configure Nimbus and register it with the container
 	kernel.Bind<IBus>().ToMethod(
 		componentContext => new BusBuilder()
 			.Configure()
-			.WithConnectionString(connectionString)
+			.WithTransport(new InProcessTransportConfiguration()
 			.WithNames("MyApp", Environment.MachineName)
 			.WithTypesFrom(handlerTypesProvider)
 			.WithNinjectDefaults(kernel)
