@@ -10,12 +10,15 @@ If you don't want to use an IoC container (but we think you probably should) you
 	//TODO: Set up your own connection string in app.config
     var connectionString = ConfigurationManager.AppSettings["AzureConnectionString"];
 
+    // Configure a Transport
+    var transport = new AzureServiceBusTransport().WithConnectionString(connectionString);
+
     // This is how you tell Nimbus where to find all your message types and handlers.
     var typeProvider = new AssemblyScanningTypeProvider(Assembly.GetExecutingAssembly());
 
     var bus = new BusBuilder().Configure()
                                 .WithNames("MyApplication", Environment.MachineName)
-                                .WithConnectionString(connectionString)
+                                .WithTransport(transport)
                                 .WithTypesFrom(typeProvider)
                                 .WithDefaultTimeout(TimeSpan.FromSeconds(10))
                                 .Build();
