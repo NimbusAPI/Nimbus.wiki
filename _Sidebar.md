@@ -3,7 +3,11 @@
 [Getting Started with Nimbus](Getting-Started-With-Nimbus)  
 
 ## Transports
-[Configuring a Transport](Configuring-a-Transport)  
+[Azure Service Bus](Configuring-Azure-Service-Bus-Transport)  
+[Windows Service Bus](Configuring-Windows-Service-Bus-Transport)  
+[Redis](Configuring-Redis-Transport)  
+[In Memory](Configuring-In-Memory-Transport)  
+
 
 ## IoC Containers
 [Configuring Nimbus With Autofac](Configuring-Nimbus-With-Autofac)  
