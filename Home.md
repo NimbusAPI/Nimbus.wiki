@@ -1,10 +1,9 @@
 # Nimbus
-Nimbus is a .NET client library to add an easy to develop against experience against the Azure Service Bus or the Windows Service Bus.
+Nimbus is a .NET client library to add an easy to develop against experience agains Azure Service Bus, Windows Service Bus, or Redis (others coming soon).
 
 If you've used NServiceBus or MassTransit before, you'll be right at home.
 
-Nimbus was designed to be lightweight and pluggable. You won't find fifty conflicting versions of other projects ILMerged into the binary. If you want to plug your own container or logging framework in, go right ahead. If you
-want something that will just work out of the box we give you that, too.
+Nimbus was designed to be lightweight and pluggable. We allow you to bring your choice of IoC container, logging framework, and serialization format.
 
 Nimbus provides implementations of all of the common messaging patterns for building distributed, service-oriented systems.
 
