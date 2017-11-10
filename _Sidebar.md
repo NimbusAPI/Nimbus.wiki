@@ -18,7 +18,11 @@
 [Multicast Request Response - take First](Multicast-Request-Response-Take-First)  
 [Large Message Support](Large-Message-Support)  
 
-## Other bits
+## Other features
 [Additional Serializers](Additional-Serializers)  
+[Interceptors](interceptors)  
 [Logging](Logging)  
+[Heartbeats](heartbeats)  
+
+## Project
 [Contributing](Contributing)  
