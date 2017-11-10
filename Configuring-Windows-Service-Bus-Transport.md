@@ -1,4 +1,4 @@
-To use the Windows Service Bus you first need to install the ASB transport as a nuget package.
+To use the Windows Service Bus you first need to install the WSB transport as a nuget package.
 
     Install-Package Nimbus.Transports.WindowsServiceBus
 
@@ -6,7 +6,7 @@ To use the Windows Service Bus you first need to install the ASB transport as a 
 Then you configure the transport and pass it to the Bus Builder.
 
 
-    var transport = new WindowsServiceBusTransport().WithConnectionString(connectionString);
+    var transport = new WindowsServiceBusTransportConfiguration().WithConnectionString(connectionString);
 
     var bus = new BusBuilder().Configure()
                                 .WithNames("MyApplication", Environment.MachineName)

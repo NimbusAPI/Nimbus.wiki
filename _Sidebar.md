@@ -6,7 +6,7 @@
 [Azure Service Bus](Configuring-Azure-Service-Bus-Transport)  
 [Windows Service Bus](Configuring-Windows-Service-Bus-Transport)  
 [Redis](Configuring-Redis-Transport)  
-[In Memory](Configuring-In-Memory-Transport)  
+[In Process](Configuring-In-Process-Transport)  
 
 
 ## IoC Containers

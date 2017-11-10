@@ -6,7 +6,7 @@ To use Azure Service Bus you first need to install the ASB transport as a nuget 
 Then you configure the transport and pass it to the Bus Builder.
 
 
-    var transport = new AzureServiceBusTransport().WithConnectionString(connectionString);
+    var transport = new AzureServiceBusTransportConfiguration().WithConnectionString(connectionString);
 
     var bus = new BusBuilder().Configure()
                                 .WithNames("MyApplication", Environment.MachineName)

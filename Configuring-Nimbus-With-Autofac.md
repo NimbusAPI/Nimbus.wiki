@@ -14,7 +14,7 @@ Now we configure Nimbus and register it with the container
     builder.RegisterNimbus(handlerTypesProvider);
     builder.Register(componentContext => new BusBuilder()
                          .Configure()
-                         .WithConnectionString(connectionString)
+                         .WithTransport(new InProcessTransportConfiguration())
                          .WithNames("MyApp", Environment.MachineName)
                          .WithTypesFrom(handlerTypesProvider)
                          .WithAutofacDefaults(componentContext)
